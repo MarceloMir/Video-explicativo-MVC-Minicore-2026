@@ -2,6 +2,10 @@
 
 Aplicación académica desarrollada con ASP.NET Web Forms, Visual Basic y .NET Framework 4.8. Permite filtrar ventas por fecha, agruparlas por vendedor y calcular la comisión según la regla asignada.
 
+## Video explicativo
+
+[Ver el video del proyecto en YouTube](https://youtu.be/i0b_QwAeKmg)
+
 ## Requisitos
 
 - Windows y Visual Studio Code.
@@ -51,3 +55,8 @@ La prueba inicia IIS Express temporalmente en el puerto 5081 y comprueba las com
 ## Publicación
 
 Para publicar se necesita un servidor Windows con IIS y ASP.NET .NET Framework 4.8, además de un servidor SQL Server accesible desde la aplicación. Compila en modo Release, configura la aplicación de IIS con CLR v4 en modo integrado y ajusta la conexión de `Web/Web.config` al entorno de destino. Inicializa la base de datos antes de usar la aplicación. Mantén las credenciales de producción fuera de Git.
+
+## Recursos de consulta
+
+- [ASP.NET Core en .NET](https://dotnet.microsoft.com/es-es/apps/aspnet) ofrece una introducción general a ASP.NET Core.
+- [Crear un proyecto Web Forms](https://learn.microsoft.com/es-es/aspnet/web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms/create-the-project) explica la estructura de un proyecto ASP.NET Web Forms.
